@@ -1,0 +1,33 @@
+{
+  "name": "api-de-noticias",
+  "version": "1.0.0",
+  "description": "es un API REST de noticias que permite realizar operaciones CRUD (Crear, Leer, Actualizar, Eliminar) sobre un conjunto de noticias almacenadas en una base de datos MongoDB. La API está construida utilizando Node.js y el framework Express, y utiliza Mongoose para interactuar con la base de datos.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js",
+    "dev:watch": "node --watch main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "API",
+    "Noticias",
+    "CRUD",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "Mongoose"
+  ],
+  "author": "Tempest4327",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "morgan": "^1.10.1"
+  }
+}
