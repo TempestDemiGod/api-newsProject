@@ -8,7 +8,11 @@ const sendErrorResponse = (res, statusCode, message, typeError, fields = []) => 
     }
     if(typeError === 'BadRequestError'){
         responseError.error.fields = fields
-    } 
+    }
+    if(statusCode === 500){
+        responseError.error.message = 'Server error. Please try again later'
+        responseError.error.type = 'InternalServerError'
+    }
     res.status(statusCode).json(responseError);
 }
 

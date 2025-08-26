@@ -20,8 +20,17 @@ class UnauthorizedError extends Error{
         this.name = 'UnauthorizedError'
     }
 }
+class ServiceUnavailableError extends Error{
+    constructor(message){
+        super(message);
+        this.statusCode = 503;
+        this.name = 'ServiceUnavailableError'
+    }
+}
+
 export {
     NotFoundError,
     BadRequestError,
-    UnauthorizedError
+    UnauthorizedError,
+    ServiceUnavailableError
 }

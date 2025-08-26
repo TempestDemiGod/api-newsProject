@@ -6,8 +6,7 @@ const errorHandler = (err, req, res, next) => {
         console.error(`[ERROR] ${err.message} `)
         console.error(`[ERROR:stack] ${err.stack} `)
     }
-    
-    sendErrorResponse(res,err.statusCode, err.message, err.name)
+    sendErrorResponse(res,err.statusCode || 500, err.message, err.name)
 }
 
 export default errorHandler;
